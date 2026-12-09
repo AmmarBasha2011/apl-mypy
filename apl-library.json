@@ -1,18 +1,19 @@
 {
-  "name": "mypy",
-  "version": "1.0.0",
-  "title": "مكتبة mypy للغة APL",
-  "description": "كلمات عربية للغة APL تلف mypy.",
-  "entry": "mypy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mypy"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mypy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mypy"
+ "name": "mypy",
+ "version": "1.0.0",
+ "title": "مكتبة mypy للغة APL",
+ "description": "كلمات عربية للغة APL تلف mypy.",
+ "entry": "mypy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mypy"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mypy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mypy",
+ "package": "mypy"
 }
